@@ -5,8 +5,11 @@ Welcome to the JS-SDK wiki!
 **Table of contents**
 
 **1. Register your app/website and ad unit**
+
 **2. Placing an Ad View: Overlay Ad**
+
 **3. Interstitial full screen ads**
+
 **4. In-content ad**
  
 ## 1. Register your app/website and ad unit
