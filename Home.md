@@ -12,7 +12,7 @@ Welcome to the JS-SDK wiki!
 
 **4. In-content ad**
  
-## 1. Register your app/website and ad unit
+### ## 1. Register your app/website and ad unit
 
 Register your website under "My Apps"
 
@@ -27,7 +27,7 @@ Register each ad space you wish to integrate in your website under "My Ad Units"
 NOTE: If you do not register individual ad units, you should pass unitId = 0. We strongly recommend registering all ad units to get better control over ad display.
 
  
-## 2. Placing an Ad View: Overlay Ad
+### ## 2. Placing an Ad View: Overlay Ad
 
 After registering ad unit (ad space), click on "Code Snippet" next to your registered ad unit to get the JS tag to be integrated in your webpage.
 
@@ -47,7 +47,7 @@ You can request for them in your page as below :
 Overlay ad will go away after being displayed
 
  
-## 3. Interstitial full screen ads :
+### ## 3. Interstitial full screen ads :
 
 For full screen ads - Put below mentioned scripts at the beginning of the <head> tag of the webpage in which you wish to display full screen ad
 
@@ -65,7 +65,7 @@ NOTE:
 Multiple tags can be passed as comma separated values e.g., "sports,entertainment"
 Website and ad units have to be registered on www.tapcliq.com
  
-## 4. In-content ad
+### ## 4. In-content ad
 
 **Placing an Ad View within the webpage: In-Content Ad**
 
